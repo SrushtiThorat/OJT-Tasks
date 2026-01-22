@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+<body>
+<header>
+<h2>Student Registration Form</h2>
+</header>
+<form>
+    <table cellpadding="8">
+        <tr>
+            <td>Name:</td>
+            <td>
+                <input type="text" name="name" required>
+            </td>
+        </tr>
+        <tr>
+            <td>Age:</td>
+            <td>
+                <input type="number" name="age" required>
+            </td>
+        </tr>
+        <tr>
+            <td>Gender:</td>
+            <td>
+                <input type="radio" name="gender" value="Male" required> Male
+                <input type="radio" name="gender" value="Female"> Female
+            </td>
+        </tr>
+        <tr>
+            <td>Email:</td>
+            <td>
+                <input type="email" name="email" required>
+            </td>
+        </tr>
+        <tr>
+            <td>Course:</td>
+            <td>
+                <select name="course" required>
+                    <option value="">Select Course</option>
+                    <option value="OS">Operating System</option>
+                    <option value="Java">Java</option>
+                    <option value="PHP">PHP Programming</option>
+                    <option value=".Net">.Net Programming</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <input type="submit" value="Register">
+                <input type="reset" value="Clear">
+            </td>
+        </tr>
+    </table>
+</form>
+
+</body>
+</html>
